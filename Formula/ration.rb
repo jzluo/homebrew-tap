@@ -1,25 +1,25 @@
 class Ration < Formula
   desc "Lightweight job queue and resource scheduler"
   homepage "https://github.com/jzluo/rationd"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jzluo/rationd/releases/download/v0.2.0/rationd-aarch64-apple-darwin.tar.gz"
-      sha256 "840082bbffc81208993097d420e03734bbbea4c5eed679e6202a896bbd0e6018"
+      url "https://github.com/jzluo/rationd/releases/download/v0.3.0/rationd-aarch64-apple-darwin.tar.gz"
+      sha256 "10b3403dc1d61c55a33414c61695b1d872309f94fe421c7a5f07564f02c9faa6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jzluo/rationd/releases/download/v0.2.0/rationd-x86_64-apple-darwin.tar.gz"
-      sha256 "04917389e5c1b33bcc5860c2661e88aceeaa4bf05a11be7a67061991d8c7d83e"
+      url "https://github.com/jzluo/rationd/releases/download/v0.3.0/rationd-x86_64-apple-darwin.tar.gz"
+      sha256 "83602be489538435e56f7778fe85708ce5acc35352829051a3776f4e0d98eafe"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jzluo/rationd/releases/download/v0.2.0/rationd-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "703aeb4a151f39409ab71f8da6959f5dcd217e6f2d3e90bce56d063013143d61"
+      url "https://github.com/jzluo/rationd/releases/download/v0.3.0/rationd-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "58e872bf3a08ca16607a3c77e89829934bf36355c9a30681123f60331e60b6f9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jzluo/rationd/releases/download/v0.2.0/rationd-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4ebf63e5a4301e839b23d95140e6993be5055482bb84879d8ec9925f72f69829"
+      url "https://github.com/jzluo/rationd/releases/download/v0.3.0/rationd-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8e795429c32e0fbe42c6752cb14556bb0a5ebeea652c5168809a943935802227"
     end
   end
   license "Apache-2.0"
